@@ -90,7 +90,7 @@ runs:
         extra_nix_config: ${{ inputs.nix-extra-config }}
 
     - name: Setup Cachix
-      uses: cachix/cachix-action@v17
+      uses: cachix/cachix-action@v18
       if: inputs.cachix-name
       with:
         name: ${{ inputs.cachix-name }}
